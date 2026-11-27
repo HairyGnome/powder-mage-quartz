@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "quartz-partial-hide-plugin": {
+      "source": "github:HairyGnome/quartz-partial-hide-plugin#v0.1.0-ai",
+      "resolved": "https://github.com/HairyGnome/quartz-partial-hide-plugin.git",
+      "commit": "61dfe4480512bc0d7c9dad0d2142dd072bf8f1cd",
+      "ref": "v0.1.0-ai",
+      "installedAt": "2026-11-27T14:35:21.238Z"
+    }
+  }
+}
