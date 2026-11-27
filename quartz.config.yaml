@@ -244,7 +244,7 @@ plugins:
       position: afterBody
       priority: 50
       display: all
-  - source: github:HairyGnome/quartz-partial-hide-plugin#v0.1.0-ai
+  - source: github:HairyGnome/quartz-partial-hide-plugin#v1.0.0-ai
     enabled: true
     options: {}
     order: 50
