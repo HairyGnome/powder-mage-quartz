@@ -42,7 +42,7 @@ New skill: Skilled Reloading - Make a Shooting check on a reload. On a success t
 | Great Axe          | Str+d10  | -       | 15     | 500  | AP1, Parry -1, Two Hands                 |
 | Sledgehammer       | Str+d6+1 | -       | 8      | 350  | AP1                                      |
 | Pike               | Str+d8   | -       | 25     | 400  | Reach 2, Two Hands                       |
-| Spear              | Str+d6   | -       | 5      | 100  | Parry +1, Reach 1, Two Hands             |
+| Spontoon           | Str+d6   | -       | 5      | 100  | Parry +1, Reach 1, Two Hands             |
 
 ## Cannons
 
