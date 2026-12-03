@@ -4,15 +4,15 @@ New skill: Skilled Reloading - Make a Shooting check on a reload. On a success t
 
 ## Blackpowder Weapons
 
-| Weapon                     | Range    | Damage          | Armor Piercing | Rate of Fire | Shots | Min STR | Weight | Cost | Reload |
-| :------------------------- | :------- | :-------------- | :------------- | :----------- | :---- | :------ | :----- | :--- | :----- |
-| Flintlock Pistol           | 5/10/20  | 2d6+1           | -              | 1            | 1     | -       | 3      | 150  | 1      |
-| Emberly Flintlock Pistol   | 15/20/30 | 2d6+2           | -              | 1            | 1     | -       | 4      | 600  | 1      |
-| Flintlock Musket           | 10/20/40 | 2d8             | -              | 1            | 1     | d6      | 15     | 300  | 1      |
-| Flintlock Rifle            | 15/30/60 | 2d8             | 2              | 1            | 1     | d6      | 8      | 300  | 2      |
-| Flintlock Longrifle        | 20/40/80 | 2d8             | 2              | 1            | 1     | d6      | 9      | 400  | 2      |
-| Flintlock Carbine          | 15/25/30 | 2d8             | -              | 1            | 1     | d6      | 8      | 250  | 1      |
-| Flintlock Grenade Launcher | 3/6/12   | 4d8 Small Burst | 4              | 1            | 1     | d6      | 8      | 1200 | 3      |
+| Weapon                   | Range    | Damage             | Armor Piercing | Rate of Fire | Shots | Min STR | Weight | Cost | Reload |
+| :----------------------- | :------- | :----------------- | :------------- | :----------- | :---- | :------ | :----- | :--- | :----- |
+| Flintlock Pistol         | 5/10/20  | 2d6+1              | -              | 1            | 1     | -       | 3      | 150  | 1      |
+| Emberly Flintlock Pistol | 15/20/30 | 2d6+2              | -              | 1            | 1     | -       | 4      | 600  | 1      |
+| Flintlock Musket         | 10/20/40 | 2d8                | -              | 1            | 1     | d6      | 15     | 300  | 1      |
+| Flintlock Rifle          | 15/30/60 | 2d8                | 2              | 1            | 1     | d6      | 8      | 300  | 2      |
+| Flintlock Longrifle      | 20/40/80 | 2d8                | 2              | 1            | 1     | d6      | 9      | 400  | 2      |
+| Flintlock Carbine        | 15/25/30 | 2d8                | -              | 1            | 1     | d6      | 8      | 250  | 1      |
+| Grenade                  | 4/8/16   | 3d6-2 Medium Blast | -              | -            | -     | d8      | 2      | 50   | -      |
 
 ## Non-Powder Ranged Weapons
 
@@ -22,6 +22,15 @@ New skill: Skilled Reloading - Make a Shooting check on a reload. On a success t
 | Hunting Longbow | 15/30/60 | 2d6+1  | -              | 1            | 1     | d8      | 5      | 300  | -      |
 | Air Pistol      | 5/10/20  | 2d6-1  | -              | 1            | 6     | d6      | 5      | 450  | 2      |
 | Air Rifle       | 15/30/60 | 2d8-1  | -              | 1            | 6     | d6      | 10     | 900  | 2      |
+
+## Ammunition
+
+| Type             | Cost | Weight | Weapons                                                     |
+| :--------------- | :--- | :----- | :---------------------------------------------------------- |
+| Shot + powder    | 1/10 | 0.5/10 | All blackpowder weapons except Grenade Launcher and Grenade |
+| Arrows/Bolts     | 1/2  | 1/5    | Bows, Crossbows                                             |
+| Grenade          | 50/1 | 2/1    | -                                                           |
+| Powder Horn (30) | 150  | 3      | Powder Mages                                                |
 
 ## Melee Weapons
 

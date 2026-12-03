@@ -8,11 +8,12 @@ New members of the cabal are trained in a school repurposed from an old textile 
 
 The following is an approximate list of known Marked:
 
-- [[Andriya]]
-- [[Erika]]
-- [[Lajos]]
-- [[Sabon]]
-- [[Tamas]]
-- [[Taniel]]
-- [[Telavere]]
-- [[Vlora]]
+- Andriya
+- Erika
+- Lajos
+- Sabon
+- Tamas
+- Taniel
+- Telavere
+- Tordas
+- Vlora

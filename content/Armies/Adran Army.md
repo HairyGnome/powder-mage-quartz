@@ -1,12 +1,12 @@
 # Organization
 
-The backbone of the Adran Army are brigades. Brigades contain about 5000 sodliers at full strength and are usually led by either a general or a colonel. They consist of batallions, each of which hold approximately 1000 men. Battallions are in turn made up of companies of about 200 soldiers, though companies rarely act alone in a battle. Companies are made up of sections of 12 men, which is mostly just a unit of soldiers who sleep together, cook together and carry their non-combat equipment together.
+The backbone of the Adran Army are brigades. Brigades contain about 5000 sodliers at full strength and are usually led by either a general or a colonel. They consist of batallions, each of which hold approximately 1000 men. Battallions are in turn made up of companies of about 200 soldiers, though companies rarely act alone in a battle. Companies are made up of squads of 12 men.
 
 Traditionally the army is commanded by the General Staff, whose chief of staff is the Field Marshal.
 
 # Uniform
 
-The Adran Army uniform consists of a black shako, dark blue jackets with silver facings and dark blue trousers. Some units may use different colors, such as the Twelfth Brigade's grenadiers, whose jackets have red facing, or the Adran dragoons who wear red jackets with blue facings.
+The Adran Army uniform consists of a black shako, dark blue jackets with a silver trim and dark blue trousers. Some units may use different colors, such as the Twelfth Brigade's grenadiers, whose jackets have a red trim, or the Adran dragoons who wear red jackets with a blue trim.
 
 Every soldier wears silver pins on their collars which represent the unit they are part of. The Twelfth Brigade's pins for example depict of two hawks over Adran mountains, while members of the [[Powder Cabal]] wear silver powder kegs.
 
