@@ -7,6 +7,15 @@
 | Saddle           | 10   | 10     |
 | Elaborate Saddle | 50   | 10     |
 
+## Vehicles
+
+| Vehicle    | Size     | Handling | Top Speed (MPH) | Toughness | Crew  | Cost  |
+| :--------- | :------- | :------- | :-------------- | :-------- | :---- | :---- |
+| Carriage   | 3        | -2       | 16              | 6         | 1+3   | 1-3k  |
+| Galleon    | 14 (GAR) | -2       | 9               | 20(4)     | 20+80 | 300k+ |
+| Rowboat    | 0        | -2       | 5               | 8         | 1+3   | 500   |
+| Speed Boat | 4        | +1       | 40              | 10(1)     | 1+3   | 60k+  |
+
 ## Adventuring Gear
 
 | Item                                                                    | Cost | Weight |
