@@ -2,7 +2,13 @@
 
 The backbone of the Adran Army are brigades. Brigades contain about 5000 sodliers at full strength and are usually led by either a general or a colonel. They consist of batallions, each of which hold approximately 1000 men. Battallions are in turn made up of companies of about 200 soldiers, though companies rarely act alone in a battle. Companies are made up of squads of 12 men.
 
-Traditionally the army is commanded by the General Staff, whose chief of staff is the Field Marshal.
+Infantry brigades also contain companies of grenadiers and light infantry.
+
+A division is the smallest unit capable of executing operations on its own. It is usually made up of two infatry brigades with artillery units, and additional support, such as engineer corps.
+
+Regiments consist of 1200-3300 men, who are trained together. Regiments have their own hometown, colors and traditions, but battallions of regiments do not necessarily serve in the same brigade, division or army.
+
+Traditionally the army is commanded by the General Staff, and the Field Marshal.
 
 # Uniform
 
@@ -41,5 +47,5 @@ Every soldier wears silver pins on their collars which represent the unit they a
 | :------------ | :--------------------------------------------------- | :----------------------------------------------------- |
 | Major         | Adjutant officer to colonels or battallion commander | Silver epaulettes on both sides                        |
 | Colonel       | Brigade or battallion commander                      | Golden epaulettes on both sides                        |
-| General       | Brigade or army commander                            | Golden epaulette on both sides with two silver stars   |
+| General       | Brigade, division or army commander                  | Golden epaulette on both sides with two silver stars   |
 | Field Marshal | Commander in chief of the Adran Army                 | Golden epaulette on both sides with three silver stars |
