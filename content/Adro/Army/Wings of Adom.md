@@ -32,7 +32,7 @@ Contrary to the Adran Army, the soldiers of the Wings of Adom wear long coats, w
 | Rank    | Insignia |
 | :------ | :------- |
 | Recruit | -        |
-| Soldier | -        |
+| Private | -        |
 
 ## NCOs
 

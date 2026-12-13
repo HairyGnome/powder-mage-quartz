@@ -1,6 +1,6 @@
 ## Mechanics
 
-New skill: Skilled Reloading - Make a Shooting check on a reload. On a success the reload does not contribute to your multi-action penalty. On a fail, you still reload your weapon, but the multi-action penalty is applied as usual.
+New skill: Skilled Reloading - Make a Shooting check on a reload. On a success the reload does not contribute to your multi-action penalty. On a fail, you still reload your weapon, but the multi-action penalty is applied as usual. If you use multiple actions at the same time to reload, you have to only roll this check once, but you have to establish how many actions you will use beforehand.
 
 ## Blackpowder Weapons
 
@@ -25,12 +25,15 @@ New skill: Skilled Reloading - Make a Shooting check on a reload. On a success t
 
 ## Ammunition
 
-| Type             | Cost | Weight | Weapons                                                     |
-| :--------------- | :--- | :----- | :---------------------------------------------------------- |
-| Arrows/Bolts     | 1/2  | 1/5    | Bows, Crossbows                                             |
-| Grenade          | 50/1 | 2/1    | -                                                           |
-| Powder Horn (30) | 150  | 3      | Powder Mages                                                |
-| Shot + powder    | 1/10 | 0.5/10 | All blackpowder weapons except Grenade Launcher and Grenade |
+| Type             | Cost  | Weight | Weapons                                                     |
+| :--------------- | :---- | :----- | :---------------------------------------------------------- |
+| Arrows/Bolts     | 1/2   | 1/5    | Bows, Crossbows                                             |
+| Grenade          | 50/1  | 2/1    | -                                                           |
+| Powder Horn (30) | 150   | 3      | Powder Mages                                                |
+| Shot + powder    | 1/10  | 0.5/10 | All blackpowder weapons except Grenade Launcher and Grenade |
+| Red stripe*      | 200/1 | 0.5/10 | All blackpowder weapons except Grenade Launcher and Grenade |
+
+*Ignores all armor/toughness granted by the **Protection** power.
 
 ## Melee Weapons
 

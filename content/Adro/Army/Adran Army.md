@@ -23,7 +23,7 @@ Every soldier wears silver pins on their collars which represent the unit they a
 | Rank     | Description                                                                 | Insignia            |
 | :------- | :-------------------------------------------------------------------------- | :------------------ |
 | Recruit  | New soldier in training                                                     | -                   |
-| Soldier  | The backbone of the Adran Army, the rank and file soldier                   | -                   |
+| Private  | The backbone of the Adran Army, the rank and file soldier                   | -                   |
 | Corporal | Rank and file soldiers used for outlining companies and sections in battles | One chevron stripes |
 
 ## NCOs
