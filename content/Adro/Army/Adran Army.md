@@ -4,7 +4,7 @@ The backbone of the Adran Army are brigades. Brigades contain about 5000 sodlier
 
 Infantry brigades also contain companies of grenadiers and light infantry.
 
-A division is the smallest unit capable of executing operations on its own. It is usually made up of two infatry brigades with artillery units, and additional support, such as engineer corps.
+A division is the smallest unit capable of executing operations on its own. It is usually made up of two infatry brigades with artillery units, and additional support, such as engineer corps or provosts.
 
 Regiments consist of 1200-3300 men, who are trained together. Regiments have their own hometown, colors and traditions, but battallions of regiments do not necessarily serve in the same brigade, division or army.
 
