@@ -9,7 +9,16 @@ draft: true
 
 Kristian
 Istvan
+Argos
+Joseph
+Damien
+Richard
 
 ### Female
 
 Silvia
+Natalia
+Rayla
+Denise
+Norah
+Norrine

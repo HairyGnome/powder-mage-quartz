@@ -10,8 +10,11 @@ The following is an approximate list of known Marked:
 
 - Andriya
 - Cenka
+- Doll
 - Erika
+- Flerrier
 - Lajos
+- Norrine
 - Sabon
 - Tamas
 - Taniel
